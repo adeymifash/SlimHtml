@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStarts JOB APPLICATION FORM</title>
+  </head>
+  <body>
+    <header>
+      <h1>TechStart Solutions JOB APPLICATION FORM</h1>
+    </header>
+    <main>
+      <p>Please all the input with asterisk(*)</p>
+      <form action="jobApplicationForm.html" method="post">
+        <!-- <form
+        action="mailto:adeyemifasiku@yahoo.com"
+        method="post"
+        enctype="text/plain"
+      > -->
+        <fieldset>
+          <legend>Personal Information:</legend>
+
+          <label for="fullName">Full name*</label>
+          <input
+            id="fullName"
+            name="fullName"
+            placeholder="John Fash"
+            type="text"
+            required
+          />
+          <label for="email">Email*</label>
+          <input
+            id="email"
+            name="email"
+            placeholder="John@yahoo.com"
+            type="email"
+            required
+          />
+          <label for="phoneNum"
+            >Phone Number*:(pls follow the pattern shown)
+          </label>
+          <input
+            id="phoneNum"
+            name="phoneNum"
+            placeholder="234-833-345-3567"
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}-[0-9]{4}"
+            type="tel"
+            required
+          />
+          <label for="address">Current address*</label>
+          <input
+            id="address"
+            name="address"
+            placeholder="No. 17 john street lagos state"
+            type="text"
+            required
+          />
+          <label for="LinkedIn">LinkedIn profile URL</label>
+          <input
+            id="LinkedIn"
+            name="LinkedIn"
+            placeholder="https://LinkedIn.com/fash"
+            type="url"
+          />
+          <label for="website">Portfolio website</label>
+          <input
+            id="website"
+            name="website"
+            placeholder="wwww.fash.com"
+            type="url"
+          />
+        </fieldset>
+        <fieldset>
+          <legend>Position Details:</legend>
+          <label for="Position">Position applying for*</label>
+          <select name="Position" id="Position" required>
+            <option value="">--select--</option>
+            <option value="Junior">Junior Developer</option>
+            <option value="Front-End">Front-End Developer</option>
+            <option value="Back-End">Back-End Developer,</option>
+            <option value="Full-Stack">Full-Stack Developer</option>
+            <option value="Designer">Designer</option>
+          </select>
+          <p>How did you hear about us?*</p>
+          <input
+            id="JobBoard"
+            name="infoHear"
+            value="JobBoard"
+            type="radio"
+            required
+          />
+          <label for="JobBoard">Job Board</label>
+
+          <input id="LinkedIn" name="infoHear" value="LinkedIn" type="radio" />
+          <label for="LinkedIn">LinkedIn</label>
+
+          <input
+            id="CompanyWeb"
+            name="infoHear"
+            value="CompanyWeb"
+            type="radio"
+          />
+          <label for="CompanyWeb">Company Website</label>
+
+          <input id="Referral" name="infoHear" value="Referral" type="radio" />
+          <label for="Referral">Referral</label>
+
+          <input id="other" name="infoHear" value="other" type="radio" />
+          <label for="other">other</label>
+
+          <p>Employment type preference*</p>
+          <input
+            id="Full-time"
+            name="EmploymentType"
+            value="Full-time"
+            type="radio"
+            required
+          />
+          <label for="Full-time">Full-time</label>
+          <input
+            id="Part-time"
+            name="EmploymentType"
+            value="Part-time"
+            type="radio"
+          />
+          <label for="Part-time">Part-time</label>
+
+          <input
+            id="Contract"
+            name="EmploymentType"
+            value="Contract"
+            type="radio"
+          />
+          <label for="Contract">Contract</label>
+
+          <input
+            id="Internship"
+            name="EmploymentType"
+            value="Internship"
+            type="radio"
+          />
+          <label for="Internship">Internship</label>
+          <br />
+          <label for="startDate">Earliest start date*</label>
+          <input id="startDate" name="startDate" type="date" required />
+
+          <label for="Salary">Salary expectation range*</label>
+          <input
+            id="Salary"
+            name="Salary"
+            type="number"
+            min="20000"
+            max="200000"
+            step="1000"
+            required
+          />
+        </fieldset>
+        <fieldset>
+          <legend>Qualifications:</legend>
+          <label for="experience">Years of experience*</label>
+          <input
+            id="experience"
+            name="experience"
+            type="number"
+            min="0"
+            max="50"
+            required
+          />
+
+          <label for="education">Highest education level*</label>
+          <select name="education" id="education" required>
+            <option value="">--select--</option>
+            <option value="HighSchool">High School</option>
+            <option value="Associate">Associate's</option>
+            <option value="Bachelor">Bachelor's</option>
+            <option value="Master">Master's</option>
+            <option value="PhD">PhD</option>
+          </select>
+          <p>Programming languages known*</p>
+          <input
+            id="HTML"
+            name="Programminglanguages"
+            value="HTML"
+            type="checkbox"
+            required
+          />
+          <label for="HTML">HTML</label>
+
+          <input
+            id="css"
+            name="Programminglanguages"
+            value="css"
+            type="checkbox"
+          />
+          <label for="css">css</label>
+
+          <input
+            id="javascript"
+            name="Programminglanguages"
+            value="javascript"
+            type="checkbox"
+          />
+          <label for="javascript">javascript</label>
+
+          <input
+            id="python"
+            name="Programminglanguages"
+            value="python"
+            type="checkbox"
+          />
+          <label for="python">python</label>
+
+          <input
+            id="java"
+            name="Programminglanguages"
+            value="java"
+            type="checkbox"
+          />
+          <label for="java">java</label>
+
+          <input
+            id="c++"
+            name="Programminglanguages"
+            value="c++"
+            type="checkbox"
+          />
+          <label for="c++">c++</label>
+
+          <input
+            id="php"
+            name="Programminglanguages"
+            value="php"
+            type="checkbox"
+          />
+          <label for="php">php</label>
+
+          <input
+            id="Ruby"
+            name="Programminglanguages"
+            value="Ruby"
+            type="checkbox"
+          />
+          <label for="Ruby">Ruby</label>
+
+          <p>Framework experience*</p>
+          <input
+            id="React"
+            name="Framework"
+            value="React"
+            type="checkbox"
+            required
+          />
+          <label for="React">React</label>
+
+          <input id="Vue" name="Framework" value="Vue" type="checkbox" />
+          <label for="Vue">Vue</label>
+
+          <input
+            id="Angular"
+            name="Framework"
+            value="Angular"
+            type="checkbox"
+          />
+          <label for="Angular">Angular</label>
+
+          <input
+            id="Node.js"
+            name="Framework"
+            value="Node.js"
+            type="checkbox"
+          />
+          <label for="Node.js">Node.js</label>
+
+          <input id="Django" name="Framework" value="Django" type="checkbox" />
+          <label for="Django">Django</label>
+
+          <input
+            id="Laravel"
+            name="Framework"
+            value="Laravel"
+            type="checkbox"
+          />
+          <label for="Laravel">Laravel</label>
+
+          <p>Available for remote work?*</p>
+          <input id="yes" name="remoteWork" value="yes" type="radio" required />
+          <label for="yes">Yes</label>
+
+          <input id="no" name="remoteWork" value="no" type="radio" />
+          <label for="no">No</label>
+        </fieldset>
+        <fieldset>
+          <legend>Additional Information:</legend>
+
+          <label for="whyWorkhere">Why do you want to work here?*</label>
+          <textarea
+            name="whyWorkhere"
+            id="whyWorkhere"
+            required
+            rows="5"
+            cols="59"
+            placeholder="tell why you want to work woth us in not less than 100 characters"
+            minlength="100"
+          ></textarea>
+
+          <label for="bigAcheive">Describe your biggest achievement*</label>
+          <textarea
+            name="bigAcheive"
+            id="bigAcheive"
+            required
+            rows="5"
+            cols="40"
+            placeholder="tell us about your biggest achievement in not less than 50 characters"
+            minlength="50"
+          ></textarea>
+          <br />
+
+          <label for="Resume"
+            >Resume upload(please upload a pdf file only)</label
+          >
+          <input id="Resume" name="Resume" type="file" />
+          <br />
+
+          <input
+            id="reference"
+            name="reference"
+            value="reference"
+            type="checkbox"
+            required
+          />
+          <label for="reference">References available upon request?*</label>
+        </fieldset>
+        <fieldset>
+          <legend>Legal:</legend>
+          <p>Authorized to work in this country?*</p>
+          <input
+            id="yes"
+            name="AuthorizedToWork"
+            value="yes"
+            type="radio"
+            required
+          />
+          <label for="yes">Yes</label>
+
+          <input id="no" name="AuthorizedToWork" value="no" type="radio" />
+          <label for="no">No</label>
+          <br />
+
+          <input
+            id="backgroundCheck"
+            name="backgroundCheck"
+            value="yes"
+            type="checkbox"
+            required
+          />
+          <label for="backgroundCheck">Agree to background check?*</label>
+
+          <input
+            id="AcknowledgeApplicationAccuracy"
+            name="AcknowledgeApplicationAccuracy"
+            value="yes"
+            type="checkbox"
+            required
+          />
+          <label for="AcknowledgeApplicationAccuracy"
+            >Acknowledge application accuracy?*</label
+          >
+        </fieldset>
+        <fieldset>
+          <button type="submit">Sumit Apllication</button>
+          <button type="reset">Clear Form</button>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>
